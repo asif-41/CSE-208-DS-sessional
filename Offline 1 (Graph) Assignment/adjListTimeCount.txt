@@ -1,0 +1,280 @@
+Graph with 1000 vertices and 1000 edges, directed
+Average time for BFS: 0
+
+Graph with 1000 vertices and 1000 edges, undirected
+Average time for BFS: 99
+
+Graph with 1000 vertices and 2000 edges, directed
+Average time for BFS: 199
+
+Graph with 1000 vertices and 2000 edges, undirected
+Average time for BFS: 199
+
+Graph with 1000 vertices and 4000 edges, directed
+Average time for BFS: 99
+
+Graph with 1000 vertices and 4000 edges, undirected
+Average time for BFS: 99
+
+Graph with 1000 vertices and 8000 edges, directed
+Average time for BFS: 199
+
+Graph with 1000 vertices and 8000 edges, undirected
+Average time for BFS: 196
+
+Graph with 1000 vertices and 16000 edges, directed
+Average time for BFS: 199
+
+Graph with 1000 vertices and 16000 edges, undirected
+Average time for BFS: 296
+
+Graph with 1000 vertices and 32000 edges, directed
+Average time for BFS: 299
+
+Graph with 1000 vertices and 32000 edges, undirected
+Average time for BFS: 498
+
+Graph with 1000 vertices and 64000 edges, directed
+Average time for BFS: 495
+
+Graph with 1000 vertices and 64000 edges, undirected
+Average time for BFS: 900
+
+
+
+Graph with 2000 vertices and 2000 edges, directed
+Average time for BFS: 99
+
+Graph with 2000 vertices and 2000 edges, undirected
+Average time for BFS: 202
+
+Graph with 2000 vertices and 4000 edges, directed
+Average time for BFS: 199
+
+Graph with 2000 vertices and 4000 edges, undirected
+Average time for BFS: 199
+
+Graph with 2000 vertices and 8000 edges, directed
+Average time for BFS: 199
+
+Graph with 2000 vertices and 8000 edges, undirected
+Average time for BFS: 398
+
+Graph with 2000 vertices and 16000 edges, directed
+Average time for BFS: 299
+
+Graph with 2000 vertices and 16000 edges, undirected
+Average time for BFS: 401
+
+Graph with 2000 vertices and 32000 edges, directed
+Average time for BFS: 399
+
+Graph with 2000 vertices and 32000 edges, undirected
+Average time for BFS: 698
+
+Graph with 2000 vertices and 64000 edges, directed
+Average time for BFS: 498
+
+Graph with 2000 vertices and 64000 edges, undirected
+Average time for BFS: 994
+
+Graph with 2000 vertices and 128000 edges, directed
+Average time for BFS: 994
+
+Graph with 2000 vertices and 128000 edges, undirected
+Average time for BFS: 1994
+
+Graph with 2000 vertices and 256000 edges, directed
+Average time for BFS: 1795
+
+Graph with 2000 vertices and 256000 edges, undirected
+Average time for BFS: 3487
+
+
+
+Graph with 4000 vertices and 4000 edges, directed
+Average time for BFS: 0
+
+Graph with 4000 vertices and 4000 edges, undirected
+Average time for BFS: 199
+
+Graph with 4000 vertices and 8000 edges, directed
+Average time for BFS: 299
+
+Graph with 4000 vertices and 8000 edges, undirected
+Average time for BFS: 501
+
+Graph with 4000 vertices and 16000 edges, directed
+Average time for BFS: 398
+
+Graph with 4000 vertices and 16000 edges, undirected
+Average time for BFS: 598
+
+Graph with 4000 vertices and 32000 edges, directed
+Average time for BFS: 596
+
+Graph with 4000 vertices and 32000 edges, undirected
+Average time for BFS: 800
+
+Graph with 4000 vertices and 64000 edges, directed
+Average time for BFS: 797
+
+Graph with 4000 vertices and 64000 edges, undirected
+Average time for BFS: 1199
+
+Graph with 4000 vertices and 128000 edges, directed
+Average time for BFS: 1097
+
+Graph with 4000 vertices and 128000 edges, undirected
+Average time for BFS: 1994
+
+Graph with 4000 vertices and 256000 edges, directed
+Average time for BFS: 2692
+
+Graph with 4000 vertices and 256000 edges, undirected
+Average time for BFS: 3686
+
+Graph with 4000 vertices and 512000 edges, directed
+Average time for BFS: 3789
+
+Graph with 4000 vertices and 512000 edges, undirected
+Average time for BFS: 7078
+
+Graph with 4000 vertices and 1024000 edges, directed
+Average time for BFS: 7080
+
+Graph with 4000 vertices and 1024000 edges, undirected
+Average time for BFS: 14159
+
+
+
+Graph with 8000 vertices and 8000 edges, directed
+Average time for BFS: 99
+
+Graph with 8000 vertices and 8000 edges, undirected
+Average time for BFS: 598
+
+Graph with 8000 vertices and 16000 edges, directed
+Average time for BFS: 797
+
+Graph with 8000 vertices and 16000 edges, undirected
+Average time for BFS: 897
+
+Graph with 8000 vertices and 32000 edges, directed
+Average time for BFS: 997
+
+Graph with 8000 vertices and 32000 edges, undirected
+Average time for BFS: 1399
+
+Graph with 8000 vertices and 64000 edges, directed
+Average time for BFS: 1396
+
+Graph with 8000 vertices and 64000 edges, undirected
+Average time for BFS: 1595
+
+Graph with 8000 vertices and 128000 edges, directed
+Average time for BFS: 1595
+
+Graph with 8000 vertices and 128000 edges, undirected
+Average time for BFS: 2493
+
+Graph with 8000 vertices and 256000 edges, directed
+Average time for BFS: 2490
+
+Graph with 8000 vertices and 256000 edges, undirected
+Average time for BFS: 4291
+
+Graph with 8000 vertices and 512000 edges, directed
+Average time for BFS: 3940
+
+Graph with 8000 vertices and 512000 edges, undirected
+Average time for BFS: 7580
+
+Graph with 8000 vertices and 1024000 edges, directed
+Average time for BFS: 8181
+
+Graph with 8000 vertices and 1024000 edges, undirected
+Average time for BFS: 14558
+
+Graph with 8000 vertices and 2048000 edges, directed
+Average time for BFS: 15065
+
+Graph with 8000 vertices and 2048000 edges, undirected
+Average time for BFS: 28554
+
+Graph with 8000 vertices and 4096000 edges, directed
+Average time for BFS: 28085
+
+Graph with 8000 vertices and 4096000 edges, undirected
+Average time for BFS: 56449
+
+
+
+Graph with 16000 vertices and 16000 edges, directed
+Average time for BFS: 99
+
+Graph with 16000 vertices and 16000 edges, undirected
+Average time for BFS: 1496
+
+Graph with 16000 vertices and 32000 edges, directed
+Average time for BFS: 1097
+
+Graph with 16000 vertices and 32000 edges, undirected
+Average time for BFS: 2296
+
+Graph with 16000 vertices and 64000 edges, directed
+Average time for BFS: 2296
+
+Graph with 16000 vertices and 64000 edges, undirected
+Average time for BFS: 2992
+
+Graph with 16000 vertices and 128000 edges, directed
+Average time for BFS: 2792
+
+Graph with 16000 vertices and 128000 edges, undirected
+Average time for BFS: 3646
+
+Graph with 16000 vertices and 256000 edges, directed
+Average time for BFS: 3593
+
+Graph with 16000 vertices and 256000 edges, undirected
+Average time for BFS: 5192
+
+Graph with 16000 vertices and 512000 edges, directed
+Average time for BFS: 4986
+
+Graph with 16000 vertices and 512000 edges, undirected
+Average time for BFS: 9234
+
+Graph with 16000 vertices and 1024000 edges, directed
+Average time for BFS: 8876
+
+Graph with 16000 vertices and 1024000 edges, undirected
+Average time for BFS: 17253
+
+Graph with 16000 vertices and 2048000 edges, directed
+Average time for BFS: 15832
+
+Graph with 16000 vertices and 2048000 edges, undirected
+Average time for BFS: 32616
+
+Graph with 16000 vertices and 4096000 edges, directed
+Average time for BFS: 31651
+
+Graph with 16000 vertices and 4096000 edges, undirected
+Average time for BFS: 61286
+
+Graph with 16000 vertices and 8192000 edges, directed
+Average time for BFS: 59016
+
+Graph with 16000 vertices and 8192000 edges, undirected
+Average time for BFS: 113990
+
+Graph with 16000 vertices and 16384000 edges, directed
+Average time for BFS: 111888
+
+Graph with 16000 vertices and 16384000 edges, undirected
+Average time for BFS: 242692
+
+
+
